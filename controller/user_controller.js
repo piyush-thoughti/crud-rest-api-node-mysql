@@ -16,6 +16,10 @@ const UserController = {
             return res.status(400).json({ success: false, message: "Please fill all the required details correctly !", errors: errors.array() });
         }
 
+
+
+        // 
+
         try {
             const name = req.body.name.trim();
             const email = req.body.email.trim();
